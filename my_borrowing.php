@@ -4,7 +4,7 @@ check_login('Student');
 
 $user_id = mysqli_real_escape_string($conn, $_SESSION['user_id']);
 
-// active loans
+
 $borrowed = mysqli_query($conn, "
     SELECT v.id_invoice, i.title, v.date_approval, v.due_date, v.status
     FROM invoices v

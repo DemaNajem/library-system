@@ -7,7 +7,7 @@ if (!$conn) {
 }
 mysqli_set_charset($conn, "utf8mb4");
 
-define("EMPLOYEE_CODE", "LIB2026");   // employee verification code
+define("EMPLOYEE_CODE", "LIB2026");   // Staff code (Employee only)
 define("FINE_PER_DAY", 0.15);         // late fee per day (JOD)
 define("LOAN_DAYS", 14);
 

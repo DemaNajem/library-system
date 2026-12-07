@@ -1,0 +1,34 @@
+body { font-family: Arial, sans-serif; margin: 0; font-size: 14px; }
+.top { background: #0b2a5b; color: #fff; padding: 10px; font-weight: bold; }
+.side { float: left; width: 150px; padding: 10px; }
+.side a { display: block; border: 1px solid #999; padding: 4px; margin-bottom: 6px; text-decoration: none; color: #000; }
+.count { background: red; color: #fff; padding: 0 6px; border-radius: 8px; }
+.container { margin-left: 180px; padding: 10px; }
+.forms { display: flex; gap: 30px; justify-content: center; margin-top: 40px; }
+.box { width: 300px; border: 1px solid #999; border-radius: 15px; padding: 15px; }
+label { display: block; margin-top: 8px; }
+input[type=text], input[type=password], select { width: 100%; padding: 5px; box-sizing: border-box; }
+input.small { width: 250px; }
+button, .btn { padding: 5px 10px; margin-top: 8px; cursor: pointer; border: 1px solid #666; background: #0b2a5b; color: #fff; text-decoration: none; display: inline-block; }
+button:disabled { background: #ccc; cursor: default; }
+td button, td .btn { margin-top: 0; }
+.green { background: green; }
+.red { background: #d33; }
+.blue { background: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+th, td { border: 1px solid #ccc; padding: 5px; }
+th { background: #0b2a5b; color: #fff; }
+.Available, .Approved { background: #2e9e4f; color: #fff; padding: 2px 6px; }
+.Borrowed, .Rejected { background: #e05555; color: #fff; padding: 2px 6px; }
+.Pending { background: #e07a10; color: #fff; padding: 2px 6px; }
+.book-form { width: 350px; border: 1px solid #999; border-radius: 15px; padding: 10px 15px; margin-top: 10px; }
+.error { background: #fde0e0; color: #b00; padding: 6px; }
+.success { background: #dff5df; color: green; padding: 6px; }
+.alert { background: #fde0e0; padding: 6px; border: 1px solid #e0a0a0; }
+.note { font-size: 12px; }
+.req { color: red; }
+input:disabled { background: #eee; }
+.confirm-box { background: #fde0e0; border: 1px solid #e0a0a0; border-radius: 10px; padding: 10px; width: 300px; margin-top: 10px; }
+.grey { background: #888; }
+.hint { display: block; font-size: 12px; color: #666; }
+.hint.bad { color: red; }
